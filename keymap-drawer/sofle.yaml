@@ -1,4 +1,4 @@
-layout: {zmk_keyboard: sofle_v2}
+layout: {zmk_keyboard: sofle}
 layers:
   Base:
   - $$mdi:keyboard-esc$$

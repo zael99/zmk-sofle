@@ -17,12 +17,5 @@ manifest:
       remote: zael99
       revision: main
       path: zmk-persistent-default-layer
-    #- name: zmk-bluetooth-rgb
-    #  remote: zael99
-    #  revision: main
-    #  path: zmk-bluetooth-rgb
-    #- name: zmk-rgb-ext
-    #  remote: zael99
-    #  revision: main
   self:
     path: boards
