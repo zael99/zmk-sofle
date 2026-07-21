@@ -1,6 +1,12 @@
 name: Draw Keymap
 on:
   workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths-ignore:
+      - "README.md"
+      - "keymap-drawer/**"
 
 jobs:
   draw:

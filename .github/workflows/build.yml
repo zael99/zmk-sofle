@@ -2,7 +2,11 @@ name: Build ZMK firmware
 on:
   workflow_dispatch:
   push:
+    branches:
+      - main
+      - staging
     paths-ignore:
+      - "README.md"
       - "keymap-drawer/**"
 
 jobs:
