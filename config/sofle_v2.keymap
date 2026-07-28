@@ -147,6 +147,29 @@
         };
     };
 
+    macros {
+        win_mode: win_mode {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings = <&bt BT_SEL 2>;
+            label = "WIN_MODE";
+        };
+
+        mac_mode: mac_mode {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings = <&bt BT_SEL 0>;
+            label = "MAC_MODE";
+        };
+
+        hypr_handheld_mode: hypr_handheld_mode {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings = <&bt BT_SEL 1>;
+            label = "HYPR_HH_MODE";
+        };
+    };
+
     keymap {
         compatible = "zmk,keymap";
 
@@ -154,11 +177,11 @@
             label = "Base";
             display-name = "Base";
             bindings = <
-&kp ESC         &kp N1        &kp N2        &kp N3              &kp N4         &kp N5       &mmv MOVE_UP     &kp N6                   &kp N7        &kp N8              &kp N9         &kp N0         &kp GRAVE
-&kp TAB         &kp Q         &kp W         &kp E               &kp R          &kp T        &mmv MOVE_DOWN   &kp Y                    &kp U         &kp I               &kp O          &kp P          &kp BSLH
-&kp LEFT_SHIFT  &kp A         &kp S         &hml LSHIFT D       &hml LCTRL F   &kp G        &mmv MOVE_LEFT   &kp H                    &hmr RCTRL J  &hmr RSHIFT K       &kp L          &kp SEMI       &kp RIGHT_SHIFT
-&kp LCTRL       &kp Z         &kp X         &kp C               &kp V          &kp B        &mmv MOVE_RIGHT  &kp N                    &kp M         &kp COMMA           &kp DOT        &kp FSLH       &kp RCTRL
-&kp C_MUTE      &kp LEFT_GUI  &kp LEFT_ALT  &mo LAYER_SETTINGS  &kp BACKSPACE  &kp SPACE    &none            &lt LAYER_SYMBOLS ENTER  &kp DEL       &mo LAYER_SETTINGS  &kp RIGHT_ALT  &kp RIGHT_GUI
+&kp ESC         &kp N1        &kp N2        &kp N3              &kp N4         &kp N5         &mmv MOVE_UP     &kp N6     &kp N7        &kp N8              &kp N9         &kp N0         &kp GRAVE
+&kp TAB         &kp Q         &kp W         &kp E               &kp R          &kp T          &mmv MOVE_DOWN   &kp Y      &kp U         &kp I               &kp O          &kp P          &kp BSLH
+&kp LEFT_SHIFT  &kp A         &kp S         &hml LSHIFT D       &hml LCTRL F   &kp G          &mmv MOVE_LEFT   &kp H      &hmr RCTRL J  &hmr RSHIFT K       &kp L          &kp SEMI       &kp RIGHT_SHIFT
+&kp LCTRL       &kp Z         &kp X         &kp C               &kp V          &kp B          &mmv MOVE_RIGHT  &kp N      &kp M         &kp COMMA           &kp DOT        &kp FSLH       &kp RCTRL
+&kp C_MUTE      &kp LEFT_GUI  &kp LEFT_ALT  &mo LAYER_SETTINGS  &kp BACKSPACE  &lt 8 SPACE    &none            &kp ENTER  &kp DEL       &mo LAYER_SETTINGS  &kp RIGHT_ALT  &kp RIGHT_GUI
             >;
 
             sensor-bindings = <&volume_scroller>;
@@ -168,11 +191,11 @@
             label = "Base Windows";
             display-name = "Base Windows";
             bindings = <
-&trans  &trans  &trans  &trans  &trans  &trans                     &trans  &trans  &trans  &trans  &trans  &trans  &trans
-&trans  &trans  &trans  &trans  &trans  &trans                     &trans  &trans  &trans  &trans  &trans  &trans  &trans
-&trans  &trans  &trans  &trans  &trans  &trans                     &trans  &trans  &trans  &trans  &trans  &trans  &trans
-&trans  &trans  &trans  &trans  &trans  &trans                     &trans  &trans  &trans  &trans  &trans  &trans  &trans
-&trans  &trans  &trans  &trans  &trans  &lt LAYER_WIN_NAV SPACE    &trans  &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans       &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans       &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans       &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans       &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans    &trans  &lt 5 ENTER  &trans  &trans  &trans  &trans
             >;
 
             sensor-bindings = <&volume_scroller>;
@@ -182,11 +205,11 @@
             label = "Base Hyprland";
             display-name = "Base Hyprland";
             bindings = <
-&trans  &trans  &trans  &trans  &trans  &trans                     &trans  &trans  &trans  &trans  &trans  &trans  &trans
-&trans  &trans  &trans  &trans  &trans  &trans                     &trans  &trans  &trans  &trans  &trans  &trans  &trans
-&trans  &trans  &trans  &trans  &trans  &trans                     &trans  &trans  &trans  &trans  &trans  &trans  &trans
-&trans  &trans  &trans  &trans  &trans  &trans                     &trans  &trans  &trans  &trans  &trans  &trans  &trans
-&trans  &trans  &trans  &trans  &trans  &lt LAYER_HYP_NAV SPACE    &trans  &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans       &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans       &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans       &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans       &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans    &trans  &lt 6 ENTER  &trans  &trans  &trans  &trans
             >;
 
             sensor-bindings = <&volume_scroller>;
@@ -194,11 +217,11 @@
 
         Base_Mac {
             bindings = <
-&trans  &trans  &trans  &trans  &trans  &trans                     &trans  &trans  &trans  &trans  &trans  &trans  &trans
-&trans  &trans  &trans  &trans  &trans  &trans                     &trans  &trans  &trans  &trans  &trans  &trans  &trans
-&trans  &trans  &trans  &trans  &trans  &trans                     &trans  &trans  &trans  &trans  &trans  &trans  &trans
-&trans  &trans  &trans  &trans  &trans  &trans                     &trans  &trans  &trans  &trans  &trans  &trans  &trans
-&trans  &trans  &trans  &trans  &trans  &lt LAYER_MAC_NAV SPACE    &trans  &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans       &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans       &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans       &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans       &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans    &trans  &lt 7 ENTER  &trans  &trans  &trans  &trans
             >;
 
             label = "Base Mac";
@@ -207,11 +230,11 @@
 
         Gaming {
             bindings = <
-&trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans     &trans  &trans  &trans  &trans  &trans
-&trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans     &trans  &trans  &trans  &trans  &trans
-&trans  &trans  &trans  &kp D   &kp F   &trans    &trans  &trans     &kp J   &kp K   &trans  &trans  &trans
-&trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans     &trans  &trans  &trans  &trans  &trans
-&trans  &trans  &trans  &trans  &trans  &trans    &trans  &kp ENTER  &trans  &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans       &trans  &trans     &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans       &trans  &trans     &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &trans  &kp D   &kp F   &trans       &trans  &trans     &kp J   &kp K   &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans       &trans  &trans     &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &kp SPACE    &trans  &kp ENTER  &trans  &trans  &trans  &trans
             >;
 
             display-name = "Gaming";
@@ -258,7 +281,7 @@
 &trans  &trans        &trans            &trans          &trans             &trans             &trans  &trans  &trans  &trans  &trans  &trans
             >;
 
-            sensor-bindings = <&scroll_encoder>;
+            sensor-bindings = <&inc_dec_kp LG(LC(LA(LEFT))) LG(LC(LA(RIGHT)))>;
         };
 
         Symbols {
@@ -293,11 +316,11 @@
             label = "Settings";
             display-name = "Settings";
             bindings = <
-&trans           &out OUT_USB                    &out OUT_BLE                      &trans                             &trans  &trans    &bt BT_SEL 1  &pdf LAYER_WIN  &pdf LAYER_HYP  &pdf LAYER_MAC  &pdf LAYER_GAME  &trans  &trans
-&trans           &trans                          &trans                            &trans                             &trans  &trans    &bt BT_SEL 3  &trans          &trans          &trans          &trans           &trans  &trans
-&trans           &trans                          &trans                            &trans                             &trans  &trans    &bt BT_SEL 0  &trans          &trans          &trans          &trans           &trans  &trans
-&trans           &rgb_ug RGB_COLOR_HSB(0,0,100)  &rgb_ug RGB_COLOR_HSB(264,82,46)  &rgb_ug RGB_COLOR_HSB(235,100,50)  &trans  &trans    &bt BT_SEL 2  &trans          &trans          &trans          &trans           &trans  &trans
-&rgb_ug RGB_TOG  &trans                          &trans                            &trans                             &trans  &trans    &trans        &trans          &trans          &trans          &trans           &trans
+&trans           &out OUT_USB                    &out OUT_BLE                      &trans                             &trans  &trans    &bt BT_SEL 1  &win_mode  &hypr_handheld_mode  &mac_mode  &pdf LAYER_GAME  &trans  &trans
+&trans           &trans                          &trans                            &trans                             &trans  &trans    &bt BT_SEL 3  &trans     &trans               &trans     &trans           &trans  &trans
+&trans           &trans                          &trans                            &trans                             &trans  &trans    &bt BT_SEL 0  &trans     &trans               &trans     &trans           &trans  &trans
+&trans           &rgb_ug RGB_COLOR_HSB(0,0,100)  &rgb_ug RGB_COLOR_HSB(264,82,46)  &rgb_ug RGB_COLOR_HSB(235,100,50)  &trans  &trans    &bt BT_SEL 2  &trans     &trans               &trans     &trans           &trans  &trans
+&rgb_ug RGB_TOG  &trans                          &trans                            &trans                             &trans  &trans    &trans        &trans     &trans               &trans     &trans           &trans
             >;
 
             sensor-bindings = <&rgb_scroll_effects>;
@@ -308,18 +331,18 @@
         compatible = "zmk,conditional-layers";
 
         Misc_Win {
-            if-layers = <LAYER_WIN_NAV LAYER_SYMBOLS>;
-            then-layer = <LAYER_MISC>;
+            if-layers = <5 8>;
+            then-layer = <9>;
         };
 
         Misc_Hyprland {
-            if-layers = <LAYER_HYP_NAV LAYER_SYMBOLS>;
-            then-layer = <LAYER_MISC>;
+            if-layers = <6 8>;
+            then-layer = <9>;
         };
 
         Misc_Mac {
-            if-layers = <LAYER_MAC_NAV LAYER_SYMBOLS>;
-            then-layer = <LAYER_MISC>;
+            if-layers = <7 8>;
+            then-layer = <9>;
         };
     };
 };
