@@ -151,21 +151,21 @@
         win_mode: win_mode {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
-            bindings = <&bt BT_SEL 2>;
+            bindings = <&bt BT_SEL 2 &pdf LAYER_WIN>;
             label = "WIN_MODE";
         };
 
         mac_mode: mac_mode {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
-            bindings = <&bt BT_SEL 0 &kp A>;
+            bindings = <&bt BT_SEL 0 &pdf LAYER_MAC>;
             label = "MAC_MODE";
         };
 
         hypr_handheld_mode: hypr_handheld_mode {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
-            bindings = <&bt BT_SEL 1>;
+            bindings = <&bt BT_SEL 1 &pdf LAYER_HYP>;
             label = "HYPR_HH_MODE";
         };
     };
