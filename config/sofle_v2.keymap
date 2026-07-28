@@ -158,7 +158,7 @@
         mac_mode: mac_mode {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
-            bindings = <&bt BT_SEL 0>;
+            bindings = <&bt BT_SEL 0 &kp A>;
             label = "MAC_MODE";
         };
 
