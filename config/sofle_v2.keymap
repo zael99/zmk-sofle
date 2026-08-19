@@ -274,11 +274,11 @@
             label = "Navigation Mac";
             display-name = "Nav Mac";
             bindings = <
-&trans  &trans        &trans            &trans          &trans             &trans             &trans  &trans  &trans  &trans  &trans  &trans  &trans
-&trans  &trans        &kp LA(LEFT)      &kp UP          &kp LA(RIGHT)      &trans             &trans  &trans  &trans  &trans  &trans  &trans  &trans
-&trans  &kp LC(LEFT)  &kp LEFT          &kp DOWN        &kp RIGHT          &kp LC(RIGHT)      &trans  &trans  &trans  &trans  &trans  &trans  &trans
-&trans  &trans        &kp LA(LG(LEFT))  &kp LA(LG(UP))  &kp LA(LG(RIGHT))  &kp LA(LG(TAB))    &trans  &trans  &trans  &trans  &trans  &trans  &trans
-&trans  &trans        &trans            &trans          &trans             &trans             &trans  &trans  &trans  &trans  &trans  &trans
+&trans  &trans        &trans            &trans          &trans             &trans             &trans  &trans  &trans          &trans          &trans           &trans  &trans
+&trans  &trans        &kp LA(LEFT)      &kp UP          &kp LA(RIGHT)      &trans             &trans  &trans  &mkp LCLK       &mmv MOVE_DOWN  &mkp RCLK        &trans  &trans
+&trans  &kp LC(LEFT)  &kp LEFT          &kp DOWN        &kp RIGHT          &kp LC(RIGHT)      &trans  &trans  &mmv MOVE_LEFT  &mmv MOVE_DOWN  &mmv MOVE_RIGHT  &trans  &trans
+&trans  &trans        &kp LA(LG(LEFT))  &kp LA(LG(UP))  &kp LA(LG(RIGHT))  &kp LA(LG(TAB))    &trans  &trans  &trans          &trans          &trans           &trans  &trans
+&trans  &trans        &trans            &trans          &trans             &trans             &trans  &trans  &trans          &trans          &trans           &trans
             >;
 
             sensor-bindings = <&inc_dec_kp LG(LC(LA(LEFT))) LG(LC(LA(RIGHT)))>;
