@@ -1,0 +1,15 @@
+{
+  "name": "ZMK Sofle Firmware",
+  "image": "zmkfirmware/zmk-dev-arm:4.1-branch",
+  "postCreateCommand": "bash -lc 'if [ ! -d .west ]; then west init -l config; fi && west update && west zephyr-export'",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-vscode.cpptools"
+      ],
+      "settings": {
+        "terminal.integrated.defaultProfile.linux": "bash"
+      }
+    }
+  }
+}

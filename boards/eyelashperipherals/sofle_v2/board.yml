@@ -1,0 +1,9 @@
+boards:
+  - name: sofle_v2_left
+    vendor: eyelashperipherals
+    socs:
+      - name: nrf52840
+  - name: sofle_v2_right
+    vendor: eyelashperipherals
+    socs:
+      - name: nrf52840
