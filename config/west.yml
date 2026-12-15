@@ -15,7 +15,7 @@ manifest:
       path: zmk-sofle
     - name: zmk-persistent-default-layer
       remote: zael99
-      revision: main
+      revision: v0.3
       path: zmk-persistent-default-layer
     #- name: zmk-bluetooth-rgb
     #  remote: zael99
