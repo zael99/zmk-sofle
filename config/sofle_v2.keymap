@@ -10,17 +10,6 @@
 #include <dt-bindings/zmk/pointing.h>
 #include <dt-bindings/zmk/rgb.h>
 
-#define LAYER_WIN 1
-#define LAYER_HYP 2
-#define LAYER_MAC 3
-#define LAYER_GAME 4
-#define LAYER_WIN_NAV 5
-#define LAYER_HYP_NAV 6
-#define LAYER_MAC_NAV 7
-#define LAYER_SYMBOLS 8
-#define LAYER_MISC 9
-#define LAYER_SETTINGS 10
-
 &mmv_input_listener { input-processors = <&zip_xy_scaler 2 1>; };
 
 &msc_input_listener { input-processors = <&zip_scroll_scaler 2 1>; };
@@ -141,15 +130,6 @@
         };
     };
 
-    macros {
-        gaming_mode: gaming_mode {
-            compatible = "zmk,behavior-macro";
-            #binding-cells = <0>;
-            bindings = <&pdf>;
-            label = "GAMING_MODE";
-        };
-    };
-
     keymap {
         compatible = "zmk,keymap";
 
@@ -161,7 +141,7 @@
 &kp TAB         &kp Q         &kp W         &kp E          &kp R          &kp T        &mmv MOVE_DOWN   &kp Y        &kp U         &kp I          &kp O          &kp P          &kp BSLH
 &kp LEFT_SHIFT  &kp A         &kp S         &hml LSHIFT D  &hml LCTRL F   &kp G        &mmv MOVE_LEFT   &kp H        &hmr RCTRL J  &hmr RSHIFT K  &kp L          &kp SEMI       &kp RIGHT_SHIFT
 &kp LCTRL       &kp Z         &kp X         &kp C          &kp V          &kp B        &mmv MOVE_RIGHT  &kp N        &kp M         &kp COMMA      &kp DOT        &kp FSLH       &kp RCTRL
-&kp C_MUTE      &kp LEFT_GUI  &kp LEFT_ALT  &mo 5          &kp BACKSPACE  &kp SPACE    &none            &lt 3 ENTER  &kp DEL       &mo 5          &kp RIGHT_ALT  &kp RIGHT_GUI
+&kp C_MUTE      &kp LEFT_GUI  &kp LEFT_ALT  &mo 5          &kp BACKSPACE  &lt 2 SPACE  &none            &lt 3 ENTER  &kp DEL       &mo 5          &kp RIGHT_ALT  &kp RIGHT_GUI
             >;
 
             sensor-bindings = <&volume_scroller>;
@@ -226,7 +206,7 @@
             label = "Settings";
             display-name = "Settings";
             bindings = <
-&trans           &trans                          &trans                            &trans                             &trans  &trans          &bt BT_SEL 1  &trans  &trans  &trans  &trans  &trans  &trans
+&trans           &pdf                           &trans                            &trans                             &trans  &trans          &bt BT_SEL 1  &trans  &trans  &trans  &trans  &trans  &trans
 &trans           &trans                          &trans                            &trans                             &trans  &out OUT_TOG    &bt BT_SEL 3  &trans  &trans  &trans  &trans  &trans  &trans
 &trans           &trans                          &trans                            &trans                             &trans  &trans          &bt BT_SEL 0  &trans  &trans  &trans  &trans  &trans  &trans
 &trans           &rgb_ug RGB_COLOR_HSB(0,0,100)  &rgb_ug RGB_COLOR_HSB(264,82,46)  &rgb_ug RGB_COLOR_HSB(235,100,50)  &trans  &trans          &bt BT_SEL 2  &trans  &trans  &trans  &trans  &trans  &trans
