@@ -140,12 +140,6 @@
             layers = <10>;
         };
 
-        clr_bt_profile {
-            bindings = <&bt BT_CLR>;
-            key-positions = <0 12>;
-            layers = <10>;
-        };
-
         RESET {
             bindings = <&sys_reset>;
             key-positions = <0 12>;
