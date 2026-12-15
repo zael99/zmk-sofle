@@ -73,7 +73,7 @@ config LED_PWM
 
 endif # ZMK_BACKLIGHT
 
-config ZMK_BEHAVIOR_PDF
-    default y
+#config ZMK_BEHAVIOR_PDF
+#    default y
 
 endif # BOARD_SOFLE_V2_LEFT || BOARD_SOFLE_V2_RIGHT
