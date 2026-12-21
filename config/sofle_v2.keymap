@@ -115,13 +115,13 @@
         clr_all_bt_profiles {
             bindings = <&bt BT_CLR_ALL>;
             key-positions = <0 12 26>;
-            layers = <4>;
+            layers = <5>;
         };
 
         clr_bt_profile {
             bindings = <&bt BT_CLR>;
             key-positions = <0 12>;
-            layers = <4>;
+            layers = <5>;
         };
     };
 
@@ -136,10 +136,22 @@
 &kp TAB         &kp Q         &kp W         &kp E          &kp R          &kp T          &mmv MOVE_DOWN   &kp Y        &kp U         &kp I          &kp O          &kp P          &kp BSLH
 &kp LEFT_SHIFT  &kp A         &kp S         &hml LSHIFT D  &hml LCTRL F   &kp G          &mmv MOVE_LEFT   &kp H        &hmr RCTRL J  &hmr RSHIFT K  &kp L          &kp SEMI       &kp RIGHT_SHIFT
 &kp LCTRL       &kp Z         &kp X         &kp C          &kp V          &kp B          &mmv MOVE_RIGHT  &kp N        &kp M         &kp COMMA      &kp DOT        &kp FSLH       &kp RCTRL
-&kp C_MUTE      &kp LEFT_GUI  &kp LEFT_ALT  &mo 4          &kp BACKSPACE  &lt 1 SPACE    &none            &lt 2 ENTER  &kp DEL       &mo 4          &kp RIGHT_ALT  &kp RIGHT_GUI
+&kp C_MUTE      &kp LEFT_GUI  &kp LEFT_ALT  &mo 5          &kp BACKSPACE  &lt 2 SPACE    &none            &lt 3 ENTER  &kp DEL       &mo 5          &kp RIGHT_ALT  &kp RIGHT_GUI
             >;
 
             sensor-bindings = <&volume_scroller>;
+        };
+
+        Gaming {
+            bindings = <
+&trans  &trans  &trans  &trans  &trans  &trans       &trans  &trans     &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans       &trans  &trans     &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &trans  &kp D   &kp F   &trans       &trans  &trans     &kp J   &kp K   &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans       &trans  &trans     &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &kp SPACE    &trans  &kp ENTER  &trans  &trans  &trans  &trans
+            >;
+
+            label = "Gaming";
         };
 
         Nav {
@@ -187,7 +199,7 @@
             label = "Settings";
             display-name = "Settings";
             bindings = <
-&trans           &trans                          &trans                            &trans                             &trans  &trans          &bt BT_SEL 1  &trans  &trans  &trans  &trans  &trans  &trans
+&trans           &to 0                           &to 1                             &trans                             &trans  &trans          &bt BT_SEL 1  &trans  &trans  &trans  &trans  &trans  &trans
 &trans           &trans                          &trans                            &trans                             &trans  &out OUT_TOG    &bt BT_SEL 3  &trans  &trans  &trans  &trans  &trans  &trans
 &trans           &trans                          &trans                            &trans                             &trans  &trans          &bt BT_SEL 0  &trans  &trans  &trans  &trans  &trans  &trans
 &trans           &rgb_ug RGB_COLOR_HSB(0,0,100)  &rgb_ug RGB_COLOR_HSB(264,82,46)  &rgb_ug RGB_COLOR_HSB(235,100,50)  &trans  &trans          &bt BT_SEL 2  &trans  &trans  &trans  &trans  &trans  &trans
@@ -202,8 +214,8 @@
         compatible = "zmk,conditional-layers";
 
         Misc {
-            if-layers = <1 2>;
-            then-layer = <3>;
+            if-layers = <2 3>;
+            then-layer = <4>;
         };
     };
 };
