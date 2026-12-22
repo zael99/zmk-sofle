@@ -1,17 +1,17 @@
 #define ZMK_POINTING_DEFAULT_MOVE_VAL 1200  // 600
 #define ZMK_POINTING_DEFAULT_SCRL_VAL 25   // 10
 
-#define LAYER_BASE = 0
-#define LAYER_GAMING = 1
-#define LAYER_NAV = 2
-#define LAYER_SYMBOLS = 3
-#define LAYER_MISC = 4
-#define LAYER_SETTINGS = 5
+#define LAYER_BASE 0
+#define LAYER_GAMING 1
+#define LAYER_NAV 2
+#define LAYER_SYMBOLS 3
+#define LAYER_MISC 4
+#define LAYER_SETTINGS 5
 
-#define BT_PROFILE_MAC = 0
-#define BT_PROFILE_HANDHELD = 1
-#define BT_PROFILE_DESKTOP_LIN = 2
-#define BT_PROFILE_DESKTOP_WIN = 3
+#define BT_PROFILE_MAC 0
+#define BT_PROFILE_HANDHELD 1
+#define BT_PROFILE_DESKTOP_LIN 2
+#define BT_PROFILE_DESKTOP_WIN 3
 
 #include <input/processors.dtsi>
 #include <zephyr/dt-bindings/input/input-event-codes.h>
