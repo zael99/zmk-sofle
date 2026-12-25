@@ -275,43 +275,43 @@ layers:
   - F11
   - F12
   - {t: '$$mdi:transfer$$', type: trans}
+  - Alt+Ctl+Gui+Q
+  - Alt+Ctl+Gui+W
+  - Alt+Ctl+Gui+E
+  - Alt+Ctl+Gui+R
+  - Alt+Ctl+Gui+T
+  - {t: '$$mdi:transfer$$', type: trans}
+  - Alt+Ctl+Gui+Y
+  - Alt+Ctl+Gui+U
+  - Alt+Ctl+Gui+I
+  - Alt+Ctl+Gui+O
+  - Alt+Ctl+Gui+P
   - {t: '$$mdi:transfer$$', type: trans}
   - {t: '$$mdi:transfer$$', type: trans}
+  - Alt+Ctl+Gui+A
+  - Alt+Ctl+Gui+S
+  - Alt+Ctl+Gui+D
+  - Alt+Ctl+Gui+F
+  - Alt+Ctl+Gui+G
+  - {t: '$$mdi:transfer$$', type: trans}
+  - Alt+Ctl+Gui+H
+  - Alt+Ctl+Gui+J
+  - Alt+Ctl+Gui+K
+  - Alt+Ctl+Gui+L
+  - {t: Alt+Ctl+Gui+;, s: 'Alt+Ctl+Gui+:'}
   - {t: '$$mdi:transfer$$', type: trans}
   - {t: '$$mdi:transfer$$', type: trans}
+  - Alt+Ctl+Gui+Z
+  - Alt+Ctl+Gui+X
+  - Alt+Ctl+Gui+C
+  - Alt+Ctl+Gui+V
+  - Alt+Ctl+Gui+B
   - {t: '$$mdi:transfer$$', type: trans}
-  - {t: '$$mdi:transfer$$', type: trans}
-  - {t: '$$mdi:transfer$$', type: trans}
-  - {t: '$$mdi:transfer$$', type: trans}
-  - {t: '$$mdi:transfer$$', type: trans}
-  - {t: '$$mdi:transfer$$', type: trans}
-  - {t: '$$mdi:transfer$$', type: trans}
-  - {t: '$$mdi:transfer$$', type: trans}
-  - {t: '$$mdi:transfer$$', type: trans}
-  - {t: '$$mdi:transfer$$', type: trans}
-  - {t: '$$mdi:transfer$$', type: trans}
-  - {t: '$$mdi:transfer$$', type: trans}
-  - {t: '$$mdi:transfer$$', type: trans}
-  - {t: '$$mdi:transfer$$', type: trans}
-  - {t: '$$mdi:transfer$$', type: trans}
-  - {t: '$$mdi:transfer$$', type: trans}
-  - {t: '$$mdi:transfer$$', type: trans}
-  - {t: '$$mdi:transfer$$', type: trans}
-  - {t: '$$mdi:transfer$$', type: trans}
-  - {t: '$$mdi:transfer$$', type: trans}
-  - {t: '$$mdi:transfer$$', type: trans}
-  - {t: '$$mdi:transfer$$', type: trans}
-  - {t: '$$mdi:transfer$$', type: trans}
-  - {t: '$$mdi:transfer$$', type: trans}
-  - {t: '$$mdi:transfer$$', type: trans}
-  - {t: '$$mdi:transfer$$', type: trans}
-  - {t: '$$mdi:transfer$$', type: trans}
-  - {t: '$$mdi:transfer$$', type: trans}
-  - {t: '$$mdi:transfer$$', type: trans}
-  - {t: '$$mdi:transfer$$', type: trans}
-  - {t: '$$mdi:transfer$$', type: trans}
-  - {t: '$$mdi:transfer$$', type: trans}
-  - {t: '$$mdi:transfer$$', type: trans}
+  - Alt+Ctl+Gui+N
+  - Alt+Ctl+Gui+M
+  - {t: 'Alt+Ctl+Gui+,', s: Alt+Ctl+Gui+<}
+  - {t: Alt+Ctl+Gui+., s: Alt+Ctl+Gui+>}
+  - {t: Alt+Ctl+Gui+/, s: 'Alt+Ctl+Gui+?'}
   - {t: '$$mdi:transfer$$', type: trans}
   - {t: '$$mdi:transfer$$', type: trans}
   - {t: '$$mdi:transfer$$', type: trans}
@@ -353,9 +353,9 @@ layers:
   - {t: '$$mdi:transfer$$', type: trans}
   - {t: '$$mdi:transfer$$', type: trans}
   - {t: '$$mdi:transfer$$', type: trans}
-  - {t: '$$mdi:transfer$$', type: trans}
-  - {t: '$$mdi:transfer$$', type: trans}
-  - {t: '$$mdi:transfer$$', type: trans}
+  - RGB ON
+  - RGB OFF
+  - RGB TOG
   - {t: '$$mdi:transfer$$', type: trans}
   - OUT USB
   - {h: '2', s: '$$mdi:bluetooth-connect$$'}
